@@ -10,7 +10,7 @@ sentence-transformers
 chromadb
 pydantic
 python-multipart
-spacy==3.8.7
+spacy==3.8.2
 nltk
 python-dotenv
 requests
